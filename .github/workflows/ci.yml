@@ -58,6 +58,10 @@ jobs:
         with:
           go-version-file: 'go.mod'
 
+      - name: Check Go vulnerabilities
+        if: steps.check-for-backend.outputs.has-backend == 'true'
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./pkg/...
+
       - name: Test backend
         if: steps.check-for-backend.outputs.has-backend == 'true'
         uses: magefile/mage-action@v1
