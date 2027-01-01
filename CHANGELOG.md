@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.29
+- Update the Go toolchain and backend dependencies to address security vulnerabilities.
+
 ## 0.0.28
 - Haystack HTTP client inherits Grafana proxy settings, request timeouts, and tracing.
 
