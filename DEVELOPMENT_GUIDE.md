@@ -9,6 +9,10 @@ To get a development environment up and running, first ensure the following are 
 3. yarn
 4. docker
 
+The `go` directive in `go.mod` sets the minimum supported Go version. CI and
+release builds use the version in `.go-version`; update it for toolchain patches
+without raising the minimum unless required.
+
 Then run the following in **different terminals**:
 
 1. Build the front-end and listen for javascript changes:
