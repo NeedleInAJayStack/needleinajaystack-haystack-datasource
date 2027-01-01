@@ -15,17 +15,17 @@ without raising the minimum unless required.
 
 Then run the following in **different terminals**:
 
-1. Build the front-end and listen for javascript changes:
-
 ```bash
+# Build the front-end and listen for javascript changes
 yarn dev
 ```
 
-1. Build the back-end, inject it into a docker image, and run it alongside a Haxall server:
-
 ```bash
+# Build the back-end, inject it into a docker image, and run it alongside a Haxall server
 mage -v && docker compose up
 ```
+
+Then open Grafana at http://localhost:3000/
 
 ## Usage
 
