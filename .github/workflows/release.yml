@@ -15,8 +15,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Read Go version
+        id: go-version
+        run: echo "version=$(cat .go-version)" >> "$GITHUB_OUTPUT"
+
       - uses: grafana/plugin-actions/build-plugin@main
         with:
-          go-version: "1.26"
+          go-version: ${{ steps.go-version.outputs.version }}
           policy_token: ${{ secrets.GRAFANA_ACCESS_POLICY_TOKEN }}
           attestation: true
