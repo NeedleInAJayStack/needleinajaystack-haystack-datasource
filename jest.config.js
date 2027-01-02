@@ -5,4 +5,7 @@ process.env.TZ = 'UTC';
 module.exports = {
   // Jest configuration provided by Grafana scaffolding
   ...require('./.config/jest.config'),
+  // The unit tests run without a browser or DOM shims.
+  testEnvironment: 'node',
+  setupFilesAfterEnv: [],
 };
