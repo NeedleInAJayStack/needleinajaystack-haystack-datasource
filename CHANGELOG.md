@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.30
+- Update Yarn dependencies to address the vulnerabilities that blocked the 0.0.29 release.
+
 ## 0.0.29
 - Update the Go toolchain and backend dependencies to address security vulnerabilities.
 
